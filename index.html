@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nguyễn Trọng Đạt - Portfolio Cá Nhân</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="cursor-glow"></div>
+
+  <header class="site-header">
+    <a class="logo" href="#about" aria-label="Trang chủ">
+      <img src="assets/logo.png" alt="Logo">
+  </a>
+    <nav class="nav-pill">
+      <a class="nav-link active" href="#about">GIỚI THIỆU</a>
+      <a class="nav-link" href="#goals">MỤC TIÊU</a>
+      <a class="nav-link" href="#projects">DỰ ÁN</a>
+      <a class="nav-link" href="#summary">TỔNG KẾT</a>
+      <a class="nav-link" href="#contact">LIÊN HỆ</a>
+    </nav>
+    <!-- <a class="cta" href="mailto:dat25023961@vnu.edu.vn">GET IN TOUCH</a> -->
+  </header>
+
+  <main>
+    <section class="hero" id="about">
+      <div class="hero-inner">
+        <div class="hero-copy" id="hero-content-inner">
+          <p class="eyebrow">Portfolio Cá Nhân</p>
+          <h1>Nguyễn<br>Trọng Đạt</h1>
+          <div class="badge">Sinh viên vật liệu</div>
+          <p class="intro">
+            Sinh viên ngành <strong>Công nghệ Vật liệu</strong> tại
+            <strong>Trường Đại học Công nghệ - VNU</strong>. Portfolio này thể hiện kỹ năng số,
+            khả năng trình bày dự án và định hướng học tập cá nhân. Đây cũng là nơi lưu giữ những thành tựu, kinh nghiệm và mục tiêu nghề nghiệp trong hành trình phát triển bản thân.
+          </p>
+          <!-- <div class="hero-actions">
+            <a class="primary-btn" href="#goals">Mục tiêu</a>
+            <a class="secondary-btn" href="#projects">Dự án</a>
+          </div> -->
+        </div>
+
+        <div class="photo-stage" aria-label="Ảnh giới thiệu portfolio">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="floating-card card-student">
+            <span>Mã sinh viên</span>
+            <b>25023961</b>
+          </div>
+          <div class="floating-card card-major">
+            <span>Ngành</span>
+            <b>Công nghệ Vật liệu</b>
+          </div>
+          <div class="portrait-frame">
+            <div class="portrait-bg"></div>
+            <img src="assets/avatar.jpg" alt="Ảnh đại diện Nguyễn Trọng Đạt" />
+            <!-- Có thể đổi thành ảnh JPG/PNG: ví dụ assets/avatar.jpg hoặc assets/avatar.png -->
+          </div>
+          <div class="scroll-chip">Lướt để khám phá ↓</div>
+        </div>
+
+        <!-- <div class="progress-count"><span id="progressNumber">000</span></div> -->
+      </div>
+      <div class="interest-showcase reveal-card">
+        <div class="interest-text">
+          <!-- <p class="eyebrow">Sở thích & Cảm hứng</p> -->
+          <h2>Sở thích &<br><em>Cảm hứng</em></h2>
+          <p>Ngoài giờ học, em quan tâm đến thiết kế giao diện, công nghệ mới, âm nhạc và thể thao. Những sở thích này giúp em có thêm cảm hứng khi trình bày bài tập và xây dựng portfolio.</p>
+          <p>Em thích cách công nghệ giúp biến kiến thức khô khan thành sản phẩm trực quan, dễ hiểu và có tính ứng dụng.</p>
+        </div>
+        <div class="interest-visual">
+          <div class="image-frame">
+            <img src="assets/play.jpg" alt="Sở thích">
+          </div>
+          <div class="visual-bubble bubble-one">Thiết kế</div>
+          <div class="visual-bubble bubble-two">Âm nhạc</div>
+          <div class="visual-bubble bubble-three">Công nghệ</div>
+          <div class="visual-bubble bubble-four">Thể thao</div>
+        </div>
+      </div>
+
+      <!-- <div class="skills-board reveal-card">
+        <div class="skills-header">
+          <div>
+            <h2>Kiến thức &<br><em>Kỹ năng</em></h2>
+          </div>
+          <p>Những kỹ năng em áp dụng trong quá trình học tập và hoàn thiện các bài dự án.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article><b>01</b><h3>Kỹ năng số</h3><p>Tìm kiếm, đánh giá và sử dụng nguồn thông tin đáng tin cậy phục vụ học tập.</p></article>
+          <article><b>02</b><h3>Trí tuệ nhân tạo</h3><p>Sử dụng AI để hỗ trợ gợi ý ý tưởng, viết prompt và cải thiện sản phẩm.</p></article>
+          <article><b>03</b><h3>Làm việc nhóm</h3><p>Biết sử dụng công cụ trực tuyến để phối hợp, phân công và theo dõi tiến độ.</p></article>
+          <article><b>04</b><h3>Quản lý dữ liệu</h3><p>Sắp xếp tệp, thư mục, hình ảnh và tài liệu một cách khoa học, dễ truy cập.</p></article>
+          <article><b>05</b><h3>Tự học & nghiên cứu</h3><p>Khả năng tìm, đọc tài liệu chuyên ngành và cập nhật xu hướng mới liên tục.</p></article>
+          <article><b>06</b><h3>Sáng tạo nội dung</h3><p>Trình bày thông tin bằng hình ảnh, bố cục và màu sắc phù hợp với người xem.</p></article>
+        </div>
+      </div> -->
+    </section>
+
+
+
+    <section class="goals panel" id="goals">
+      <div class="section-title orange-title">
+        <h2>Mục tiêu</h2>
+      </div>
+
+      <div class="target-section target-one reveal-card">
+        <div class="target-content">
+          <p class="eyebrow">Định hướng & Học tập</p>
+          <h2>Mục tiêu <em>Phát triển</em></h2>
+          <p class="target-lead">
+            Không ngừng học hỏi và nâng cao năng lực chuyên môn trong lĩnh vực <strong>Công nghệ Vật liệu</strong>, hướng tới việc làm chủ kiến thức nền tảng, kỹ năng nghiên cứu và tư duy đổi mới sáng tạo. 
+          </p>
+          <div class="target-mini-list">
+            <div><span>✦</span><b>Ngoại ngữ & Hội nhập</b><small>Nâng cao trình độ tiếng Anh, mở rộng cơ hội học tập và làm việc trong môi trường quốc tế.</small></div>
+            <div><span>✦</span><b>Chuyên môn vững chắc</b><small>Xây dựng nền tảng vững chắc về khoa học và công nghệ vật liệu.</small></div>
+            <div><span>✦</span><b>Phát triển bản thân</b><small>Không ngừng học hỏi để hoàn thiện kiến thức và kỹ năng.</small></div>
+          </div>
+        </div>
+        <div class="target-visual laptop-card">
+          <div class="screen-card">
+            <span>Định hướng trọng tâm</span>
+            <ul>
+              <li>Kiến thức vật liệu</li>
+              <li>Nghiên cứu & sáng tạo</li>
+              <li>Tiếng Anh chuyên ngành</li>
+              <li>Hội nhập quốc tế</li>
+              <li>Phát triển bản thân</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="target-section target-two reveal-card">
+        <!-- <div class="floating-notes" aria-hidden="true">
+          <div class="note note-1">
+            <b>Lưu trữ thành quả</b>
+            <small>Tổng hợp các bài tập và sản phẩm học tập</small>
+          </div>
+      
+          <div class="note note-2">
+            <b>Phát triển kỹ năng số</b>
+            <small>Ứng dụng công nghệ và AI trong học tập</small>
+          </div>
+      
+          <div class="note note-3">
+            <b>Theo dõi tiến bộ</b>
+            <small>Ghi nhận quá trình phát triển bản thân</small>
+          </div>
+      
+          <div class="note note-4">
+            <b>Hồ sơ học tập</b>
+            <small>Giới thiệu năng lực một cách chuyên nghiệp</small>
+          </div>
+        </div> -->
+        <div class="target-visual" aria-hidden="true">
+          <img src="assets/ai.jpg" alt="Minh họa mục tiêu Portfolio">
+        </div>
+        <div class="target-content">
+          <p class="eyebrow">Lý do xây dựng</p>
+      
+          <h2>Mục tiêu <em>Portfolio</em></h2>
+      
+          <p class="intro-text">
+            Portfolio xây dựng nhằm tổng hợp các kết quả học tập trong môn <strong>Nhập môn Công nghệ số và Ứng dụng Trí tuệ nhân tạo</strong>, thể hiện quá trình phát triển kỹ năng số, khả năng ứng dụng AI và những kinh nghiệm tích lũy được trong suốt quá trình học tập. 
+          </p>
+      
+          <div class="number-list">
+            <div>
+              <span>1</span>
+              <p>
+                <strong>Tổng hợp sản phẩm học tập</strong><br>
+                Lưu trữ và trình bày các bài tập, dự án và sản phẩm đã hoàn thành.
+              </p>
+            </div>
+      
+            <div>
+              <span>2</span>
+              <p>
+                <strong>Thể hiện kỹ năng công nghệ số và AI</strong><br>
+                Minh chứng khả năng sử dụng công cụ số và ứng dụng trí tuệ nhân tạo.
+              </p>
+            </div>
+      
+            <div>
+              <span>3</span>
+              <p>
+                <strong>Theo dõi quá trình phát triển</strong><br>
+                Quan sát sự tiến bộ của bản thân qua từng giai đoạn học tập và thực hành.
+              </p>
+            </div>
+      
+            <div>
+              <span>4</span>
+              <p>
+                <strong>Xây dựng hồ sơ năng lực cá nhân</strong><br>
+                Tạo một Portfolio trực tuyến phục vụ học tập và định hướng nghề nghiệp.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      
+    </section>
+
+
+    <section class="projects panel" id="projects">
+      <div class="section-title">
+        <h2>Dự án học tập</h2>
+      </div>
+
+      <div class="project-grid">
+        <a class="project-card" href="projects/bai-1.html">
+          <div class="project-image bai1-img"><span>Bài 01</span></div>
+          <span>Bài 1: Máy tính và các thiết bị ngoại vi</span>
+          <p>Rèn luyện kỹ năng tạo, đổi tên, sao chép, di chuyển, xóa tệp tin và thư mục một cách thành thạo trên hệ điều hành Windows. Làm quen với việc sắp xếp và quản lý dữ liệu cá nhân theo một quy trình khoa học, logic giúp tiết kiệm thời gian.</p>
+          <small>Xem Bài tập 1 →</small>
+        </a>
+        <a class="project-card" href="projects/bai-2.html">
+          <div class="project-image bai2-img"><span>Bài 02</span></div>
+          <span>Bài 2: Khai thác dữ liệu và thông tin</span>
+          <p>Phát triển kỹ năng tìm kiếm tài liệu học thuật từ các nguồn uy tín như Google Scholar, tạp chí khoa học. Đồng thời, rèn luyện cách đánh giá độ tin cậy của nguồn tin dựa trên các tiêu chí như tác giả, đơn vị xuất bản và phương pháp nghiên cứu.</p>
+          <small>Xem bài tập 2 →</small>
+        </a>
+        <a class="project-card" href="projects/bai-3.html">
+          <div class="project-image bai3-img"><span>Bài 03</span></div>
+          <span>Bài 3: Tổng quan về trí tuệ nhân tạo</span>
+          <p>Rèn luyện kỹ năng viết câu lệnh để khai thác hiệu quả các công cụ trí tuệ nhân tạo đặc biệt là các AI như ChatGPT, CladeCode,... Qua việc so sánh các cấp độ câu lệnh từ cơ bản đến nâng cao, giúp sinh viên rút ra được nguyên tắc sử dụng AI hiệu quả hơn.</p>
+          <small>Xem bài tập 3 →</small>
+        </a>
+        <a class="project-card" href="projects/bai-4.html">
+          <div class="project-image bai4-img"><span>Bài 04</span></div>
+          <span>Bài 4: Giao tiếp và hợp tác trong môi trường số</span>
+          <p>Thành thạo các công cụ trực tuyến như Trello, Google Docs, Drive, Teams. Sinh viên biết cách tự quản lý nhiệm vụ cá nhân, đóng góp nội dung, lưu trữ tệp khoa học và giao tiếp chủ động trong môi trường nhóm – những kỹ năng cần thiết cho học tập và làm việc theo dự án.</p>
+          <small>Xem bài tập 4 →</small>
+        </a>
+        <a class="project-card" href="projects/bai-5.html">
+          <div class="project-image bai5-img"><span>Bài 05</span></div>
+          <span>Bài 5: Sáng tạo nội dung số</span>
+          <p>Trang bị kỹ năng sử dụng các công cụ AI tạo sinh (ChatGPT, DALL‑E, Canva AI) để hỗ trợ quá trình sáng tạo nội dung số. Sinh viên hiểu được điểm mạnh, điểm yếu của từng công cụ, biết cách kết hợp đầu ra của AI với ý tưởng cá nhân để tạo ra sản phẩm hoàn chỉnh và có tính sáng tạo.</p>
+          <small>Xem bài tập 5 →</small>
+        </a>
+        <a class="project-card" href="projects/bai-6.html">
+          <div class="project-image bai6-img"><span>Bài 06</span></div>
+          <span>Bài 6: An toàn và liêm chính học thuật trong môi trường số</span>
+          <p>Nâng cao nhận thức về đạo đức khi sử dụng AI trong học thuật, bao gồm ranh giới giữa hỗ trợ và gian lận, vấn đề sở hữu trí tuệ, trích dẫn nguồn AI. Sinh viên xây dựng được bộ nguyên tắc cá nhân để sử dụng AI một cách minh bạch, trung thực và có trách nhiệm.</p>
+          <small>Xem bài tập 6 →</small>
+        </a>
+      </div>
+    </section>
+
+    <section class="summary-card panel reveal-card" id="summary">
+      <div class="summary-inner">
+        <div class="summary-copy">
+          <h2>Tổng kết</h2>
+
+          <!-- <div class="summary-list">
+            <div>
+              <span>1</span>
+              <p>
+                <strong>Chia sẻ trải nghiệm & cảm nhận cá nhân</strong><br>
+                Quá trình hoàn thiện Portfolio giúp em chủ động hơn trong tư duy số, biết cách sắp xếp sản phẩm học tập và trình bày năng lực bản thân rõ ràng hơn.
+              </p>
+            </div>
+
+            <div>
+              <span>2</span>
+              <p>
+                <strong>Kiến thức & kỹ năng quan trọng đã học</strong><br>
+                Em đã vận dụng kỹ năng tìm kiếm thông tin, khai thác công cụ AI, quản lý dữ liệu, làm việc nhóm và sáng tạo nội dung số trong quá trình học tập.
+              </p>
+            </div>
+
+            <div>
+              <span>3</span>
+              <p>
+                <strong>Trình bày điểm tâm đắc & thách thức</strong><br>
+                Em tâm đắc với việc xây dựng không gian lưu trữ dự án cá nhân. Dù còn gặp khó khăn khi tối ưu giao diện, em đã cố gắng hoàn thiện sản phẩm chuyên nghiệp hơn.
+              </p>
+            </div>
+          </div> -->
+        </div>
+
+        <!-- <div class="thanks-card">
+          <h3>CẢM ƠN!</h3>
+          <p>Đã đồng hành cùng Nguyễn Trọng Đạt</p>
+        </div> -->
+      </div>
+      <div class="skills-board reveal-card summary-skills">
+        <div class="skills-header">
+          <div>
+            <h2>Trải nghiệm &<em> Cảm nhận</em></h2>
+          </div>
+          
+        </div>
+
+        <div class="skills-grid">
+          <article><b>01</b><h3>Chủ động học tập</h3><p>Tự tìm kiếm tài liệu, xây dựng kế hoạch và hoàn thành các nhiệm vụ học tập hiệu quả hơn.</p></article>
+          <article><b>02</b><h3>Tư duy trình bày</h3><p>Rèn luyện khả năng sắp xếp nội dung, thiết kế bố cục và truyền đạt thông tin trực quan.</p></article>
+          <article><b>03</b><h3>Phát triển bản thân</h3><p>Tăng sự tự tin trong việc ứng dụng công nghệ số và các công cụ hỗ trợ học tập hiện đại.</p></article>
+          
+        </div>
+      </div>
+
+      <div class="skills-board reveal-card summary-skills">
+        <div class="skills-header">
+          <div>
+            <h2>Kiến thức &<br><em>Kỹ năng</em></h2>
+          </div>
+          <p>Những kỹ năng em áp dụng trong quá trình học tập và hoàn thiện các bài dự án.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article><b>01</b><h3>Kỹ năng số</h3><p>Tìm kiếm, đánh giá và sử dụng nguồn thông tin đáng tin cậy phục vụ học tập.</p></article>
+          <article><b>02</b><h3>Trí tuệ nhân tạo</h3><p>Sử dụng AI để hỗ trợ gợi ý ý tưởng, viết prompt và cải thiện sản phẩm.</p></article>
+          <article><b>03</b><h3>Làm việc nhóm</h3><p>Biết sử dụng công cụ trực tuyến để phối hợp, phân công và theo dõi tiến độ.</p></article>
+          <article><b>04</b><h3>Quản lý dữ liệu</h3><p>Sắp xếp tệp, thư mục, hình ảnh và tài liệu một cách khoa học, dễ truy cập.</p></article>
+          <article><b>05</b><h3>Tự học & nghiên cứu</h3><p>Khả năng tìm, đọc tài liệu chuyên ngành và cập nhật xu hướng mới liên tục.</p></article>
+          <article><b>06</b><h3>Sáng tạo nội dung</h3><p>Trình bày thông tin bằng hình ảnh, bố cục và màu sắc phù hợp với người xem.</p></article>
+        </div>
+      </div>
+
+
+      <div class="skills-board reveal-card summary-skills">
+        <div class="skills-header">
+          <div>
+            <h2>Điểm tâm đắc & <em>Thách thức</em></h2>
+          </div>
+      
+        </div>
+
+        <div class="skills-grid">
+          <article><b>01</b><h3>Xây dựng Portfolio cá nhân</h3><p>Tâm đắc nhất là tạo được không gian lưu trữ và giới thiệu thành quả học tập một cách chuyên nghiệp.</p></article>
+          <article><b>02</b><h3>Tối ưu giao diện</h3><p>Gặp nhiều khó khăn trong việc căn chỉnh bố cục, màu sắc và trải nghiệm người dùng trên website.</p></article>
+          <article><b>03</b><h3>Hoàn thiện nội dung</h3><p>Cần nhiều thời gian để chọn lọc thông tin, chỉnh sửa nội dung và đảm bảo tính thống nhất của toàn bộ portfolio.</p></article>
+          
+        </div>
+      </div>
+
+      
+    </section>
+
+    <section class="contact panel" id="contact">
+
+      <div class="contact-card">
+    
+        <h2>Liên hệ</h2>
+    
+       
+    
+        <div class="contact-info">
+    
+          <div class="info-item">
+            <span>Mã sinh viên</span>
+            <strong>25023961</strong>
+          </div>
+    
+          <div class="info-item">
+            <span>Ngành học</span>
+            <strong>Công nghệ Vật liệu và Vi điện tử</strong>
+          </div>
+    
+          <div class="info-item">
+            <span>Trường</span>
+            <strong>Trường Đại học Công nghệ - ĐHQGHN</strong>
+          </div>
+    
+          <div class="info-item">
+            <span>Email</span>
+            <strong>25023961@vnu.edu.vn</strong>
+          </div>
+    
+          <div class="info-item">
+            <span>Số điện thoại</span>
+            <strong>0395164968</strong>
+          </div>
+
+          <div class="info-item">
+            <span>Địa chỉ</span>
+            <strong>5 Nguyễn Trãi, Thanh Xuân, Hà Nội</strong>
+          </div>
+    
+        </div>
+    
+       
+    
+      </div>
+    
+    </section>
+
+    <section class="thanks-section">
+
+      <div class="thanks-content">
+    
+        <div class="thanks-left">
+    
+    
+          <h2>Cảm ơn<br><em>đã theo dõi!</em></h2>
+    
+          <p>
+            Em xin chân thành cảm ơn thầy cô và các bạn đã dành thời gian
+            xem Portfolio này. Đây là nơi tổng hợp những kết quả học tập,
+            kỹ năng số và quá trình phát triển trong môn học
+            <strong>Nhập môn Công nghệ số và Ứng dụng Trí tuệ nhân tạo</strong>.
+          </p>
+    
+          <p>
+            Hy vọng những nội dung trong Portfolio có thể thể hiện được
+            sự nỗ lực, tinh thần học hỏi và định hướng phát triển của bản thân
+            trong tương lai.
+          </p>
+    
+    
+        </div>
+    
+        <div class="thanks-right">
+          <img src="assets/thankyou.jpg" alt="Thank you">
+        </div>
+    
+      </div>
+    
+    </section>
+  </main>
+
+  <footer>© 2026 Nguyễn Trọng Đạt - Digital Portfolio</footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
